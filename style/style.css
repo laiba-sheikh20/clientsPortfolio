@@ -1,0 +1,543 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap");
+
+:root {
+  --mainBackgroundColorBlack: #1a1a1a;
+  --sectionsBackgroundColorWhite: #f5f5f5;
+
+  /* text color */
+  --textOnDarkBackground: #f5f5f5;
+  --textOnLightBackground: #1a1a1a;
+  --paragraphTextColor: #777777;
+  --buttonColor: #fabb00;
+
+  /* fontFamily */
+  --montserratFont: "Montserrat", sans-serif;
+  --playFairFont: "Playfair", serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: var(--montserratFont);
+}
+ul,
+li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+#loader {
+  position: fixed;
+  inset: 0;
+  background-color: #1a1a1a;
+  z-index: 9999;
+}
+
+.text-pink {
+  color: #e91e63;
+}
+
+.letter {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.6s forwards;
+}
+
+.letter:nth-child(1) {
+  animation-delay: 0.1s;
+}
+.letter:nth-child(2) {
+  animation-delay: 0.3s;
+}
+.letter:nth-child(3) {
+  animation-delay: 0.5s;
+}
+.letter:nth-child(4) {
+  animation-delay: 0.7s;
+}
+.letter:nth-child(5) {
+  animation-delay: 0.9s;
+}
+.letter:nth-child(6) {
+  animation-delay: 1.1s;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth fade out */
+.fade-out {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+h1 {
+  font-family: var(--playFairFont);
+  font-size: 3rem; /* Big, bold title */
+  line-height: 3.6rem;
+  color: #e91e63; /* Accent color */
+  font-weight: 700; /* Bold */
+  letter-spacing: 0.0625rem;
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+}
+
+p {
+  font-size: 1.1rem;
+  color: var(--paragraphTextColor);
+  line-height: 1.5;
+  margin-bottom: 0.9375rem;
+}
+/* navBar Start */
+.navbar-brand {
+  font-family: var(--playFairFont);
+  font-style: italic;
+}
+nav .btn-animated {
+  position: relative;
+  display: inline-block;
+  padding: 0.75rem 1.875rem;
+  border: 0.125rem solid var(--buttonColor);
+  background-color: transparent;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+nav .btn-animated a {
+  color: var(--buttonColor);
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.4s;
+  position: relative;
+}
+nav .btn-animated::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--buttonColor);
+  top: 0;
+  left: -100%;
+  z-index: -1;
+  transition: all 0.4s;
+}
+nav .btn-animated:hover a {
+  color: var(--textOnDarkBackground);
+  z-index: 11;
+}
+nav .btn-animated:hover::before {
+  left: 0;
+  z-index: 1;
+}
+.nav-item {
+  transition: 0.4s;
+}
+.nav-item:hover {
+  background: var(--buttonColor);
+  border-radius: 0.25rem;
+}
+.nav-link.active {
+  background-color: var(--buttonColor) !important;
+  border-radius: 0.25rem;
+  color: white !important;
+}
+/* navBar end */
+
+/* heroSection start */
+.hero-section {
+  /* height: 100vh; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-section .centerContentOfHeroSection {
+  /* height: 100%; */
+  margin-top: 6.25rem;
+}
+.atherInfo .btn-animated {
+  position: relative;
+  display: inline-block;
+  padding: 0.75rem 1.875rem;
+  border: 0.125rem solid var(--buttonColor);
+  background-color: transparent;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+.atherInfo .btn-animated a {
+  color: var(--buttonColor);
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.4s;
+  position: relative;
+}
+.atherInfo .btn-animated::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--buttonColor);
+  top: 0;
+  left: -100%;
+  z-index: -1;
+  transition: all 0.4s;
+}
+.atherInfo .btn-animated:hover a {
+  color: var(--textOnDarkBackground);
+  z-index: 111;
+}
+.atherInfo .btn-animated:hover::before {
+  left: 0;
+  z-index: 1;
+}
+/* heroSection end */
+
+/* aboutMe start */
+.aboutMe {
+  background: var(--sectionsBackgroundColorWhite);
+}
+.aboutMe img {
+  height: 32rem;
+  width: 28.1875rem;
+}
+.socialIcon {
+  color: var(--buttonColor);
+  font-size: 0.9375rem;
+  width: 1.875rem;
+  height: 1.875rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--mainBackgroundColorBlack);
+  text-decoration: none;
+  transition: 0.4s;
+}
+.socialIcon:nth-child(3) {
+  font-size: 0.875rem;
+}
+.socialIcon:hover {
+  background-color: var(--buttonColor);
+  color: var(--textOnDarkBackground);
+}
+/* aboutMe end */
+
+/* project start */
+.card {
+  min-height: 350px; /* Ya jitni tum chaho */
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+.card-img-top {
+  height: 280px;
+  object-fit: cover;
+}
+/* project end */
+
+/* service start */
+.text-pink {
+  color: var(--buttonColor);
+  font-size: 2.1875rem;
+}
+.services .card {
+  min-height: 150px !important;
+  transform: scale(1);
+  transition: 0.2s;
+}
+.services .card:hover {
+  transform: scale(1.03);
+  border-color: var(--buttonColor);
+}
+/* service end */
+
+/* contact start */
+.contact h1 {
+  color: var(--textOnDarkBackground);
+}
+.contact .introParagraph {
+  margin-bottom: 3.75rem;
+}
+.contact .leftSide {
+  color: var(--textOnDarkBackground);
+  padding-right: 3.4375rem;
+}
+.contact .socialIcon {
+  background: var(--textOnDarkBackground);
+}
+.contact .socialIcon:hover {
+  background: var(--buttonColor);
+}
+.contact .form-label {
+  color: var(--textOnDarkBackground);
+}
+.contact form .form-control {
+  padding: 0.6875rem 0.9375rem;
+}
+.contact form .form-control {
+  outline: none; /* Blue glow hatayega */
+  box-shadow: none; /* Kisi bhi default shadow ko remove karega */
+  border: 0.125rem solid transparent;
+}
+.contact form .form-control:focus,
+.contact form .form-control:hover {
+  border: 0.125rem solid var(--buttonColor);
+  border: 0.125rem solid var(--buttonColor);
+}
+.contact form textarea {
+  resize: none;
+}
+.contact form .form-label {
+  margin-left: 0.3125rem;
+}
+.contact form .btn-animated {
+  position: relative;
+  display: inline-block;
+  padding: 0.75rem 1.875rem;
+  color: var(--buttonColor);
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 0.125rem solid var(--buttonColor);
+  background-color: transparent;
+  overflow: hidden;
+  transition: color 0.4s ease-in-out;
+  border-radius: 0.5rem;
+  z-index: 1;
+  background: none;
+}
+.contact form .btn-animated::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: var(--buttonColor);
+  top: 0;
+  left: -100%;
+  z-index: -1;
+  transition: all 0.4s ease-in-out;
+}
+.contact form .btn-animated:hover {
+  color: #fff;
+}
+.contact form .btn-animated:hover::before {
+  left: 0;
+}
+/* contact end */
+
+/* footer start */
+footer {
+  background-color: var(--mainBackgroundColorBlack);
+}
+.footer .row {
+  justify-content: space-between;
+  gap: 0; /* Bootstrap 5 supports gap directly */
+}
+.footerLogo {
+  font-size: 1.875rem !important;
+}
+.quickLinks {
+  flex: 0 0 9.375rem;
+  max-width: 12.5rem !important;
+}
+.quickLinks li a {
+  text-decoration: none;
+  color: var(--paragraphTextColor);
+  position: relative;
+}
+.quickLinks li a::after {
+  content: "";
+  width: 0%;
+  height: 0.0625rem;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: var(--buttonColor);
+  transition: 0.4s;
+}
+.quickLinks li a:hover {
+  color: var(--textOnDarkBackground);
+  transition: 0.4s;
+}
+.quickLinks li a:hover::after {
+  width: 100%;
+}
+.getInTouchLink {
+  color: var(--paragraphTextColor);
+  text-decoration: none;
+  position: relative;
+}
+.getInTouchLink::after {
+  content: "";
+  width: 0%;
+  height: 0.0625rem;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: var(--buttonColor);
+  transition: 0.4s;
+}
+.getInTouchLink:hover {
+  color: var(--textOnDarkBackground);
+  transition: 0.4s;
+}
+.getInTouchLink:hover::after {
+  width: 100%;
+}
+footer .socialIcon {
+  background: var(--textOnDarkBackground);
+}
+footer .copyRightParagraph {
+  color: var(--buttonColor);
+}
+/* footer end */
+.custom-toggler {
+  background-color: var(--buttonColor) !important; /* Pink background */
+  border: none;
+  border-radius: 0.25rem;
+  padding: 0.375rem 0.625rem;
+}
+
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='white' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+/* media query */
+@media (max-width: 1200px) {
+  html {
+    font-size: 15px;
+  }
+  /* .aboutMe img{
+    width: 21.4375rem;
+    height: 26.8125rem;
+  }
+  .aboutRightSide p{
+    font-size: 1rem;
+  } */
+}
+@media (max-width: 1024px) {
+  /* .hero-section .container{
+    padding-right: unset !important;
+    padding-left: unset !important;
+    margin-right: unset !important;
+    margin-left: unset !important;
+    max-width: 90% !important;
+  }
+  .hero-section .centerContentOfHeroSection{
+    justify-content: space-between;
+  }
+  .hero-section .rightImageOfHeroSection{
+        width: 45%;
+        padding-left: unset;
+        padding-right: unset;
+  }
+  .hero-section .rightImageOfHeroSection img{
+    max-width: 100% !important;
+  } */
+  html {
+    font-size: 14px;
+  }
+}
+@media (max-width: 992px) {
+  html {
+    font-size: 13px;
+  }
+  .hero-section .container {
+    padding-right: unset !important;
+    padding-left: unset !important;
+    margin-right: unset !important;
+    margin-left: unset !important;
+    max-width: 90% !important;
+  }
+}
+@media (max-width: 600px) {
+  .hero-section img {
+    margin-bottom: 1.5rem;
+  }
+  .centerContentOfHeroSection {
+    padding-top: 4.375rem !important;
+    margin-top: unset !important;
+  }
+  .centerContentOfHeroSection h1 {
+    font-size: 1.75rem;
+  }
+  .centerContentOfHeroSection p {
+    font-size: 1rem;
+  }
+  .centerContentOfHeroSection .rightImageOfHeroSection {
+    margin-bottom: unset !important;
+    max-width: 250px;
+  }
+  .aboutRightSide h1 {
+    font-size: 1.75rem;
+  }
+  .aboutRightSide {
+    text-align: center;
+  }
+  .aboutRightSide p {
+    font-size: 1rem;
+  }
+  .aboutSocialIcons {
+    justify-content: center;
+  }
+  .aboutMe img {
+    width: 100%;
+  }
+  .prevIcon,
+  .nextIcon {
+    margin: 0 -1.125rem;
+  }
+  .project h1 {
+    font-size: 1.75rem;
+  }
+  .project p {
+    font-size: 1rem;
+  }
+  .project p br {
+    display: none;
+  }
+  .contact .introParagraph {
+    font-size: 1rem;
+    margin-bottom: 1.5625rem;
+  }
+  .contact .leftSide {
+    text-align: center;
+    padding: 0 0.9375rem;
+  }
+  .contact .leftSide p br {
+    display: none;
+  }
+  .contactSocialIcon {
+    justify-content: center;
+  }
+  .contact h1 {
+    font-size: 1.75rem;
+  }
+  .contact .leftSide h3 {
+    font-size: 1.125rem;
+  }
+  .contact .leftSide p {
+    font-size: 1rem;
+  }
+  .footerLogo {
+    font-size: 1.75rem !important;
+  }
+  footer .footerAbout p {
+    font-size: 1.125rem;
+  }
+  footer .quickLinks h5,
+  footer .getInTouch h5,
+  footer .socialIconsPart h5 {
+    font-size: 1.25rem;
+  }
+  footer .quickLinks p,
+  footer .getInTouch p,
+  footer .socialIconsPart p {
+    font-size: 1.125rem;
+  }
+}

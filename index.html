@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ather Portfolio</title>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style/style.css" />
+    <link rel="shortcut icon" href="./images/favIcon/img1.png" type="image/x-icon">
+
+    <!-- Bootstrap Link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <!-- fontAwesome Link -->
+    <script
+      src="https://kit.fontawesome.com/651aa0788a.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div
+      id="loader"
+      class="d-flex justify-content-center align-items-center vh-100 bg-dark text-white flex-column"
+    >
+      <div class="d-flex gap-2 fs-1 fw-bold">
+        <span class="letter">A</span>
+        <span class="letter">T</span>
+        <span class="letter">H</span>
+        <span class="letter">E</span>
+        <span class="letter">R</span>
+        <span class="letter text-pink">.</span>
+      </div>
+    </div>
+
+    <!-- navBarStart -->
+    <nav
+      class="navbar navbar-expand-lg px-md-5 position-fixed top-0 w-100 z-3"
+      style="background-color: #1a1a1a"
+      id="navBar"
+    >
+      <div class="container">
+        <!-- Left: Brand -->
+        <a class="navbar-brand text-white fw-bold fs-2" href="index.html"
+          >Ather<span style="color: #fabb00; margin-left: 1px">.</span>
+        </a>
+
+        <!-- Mobile Toggler -->
+        <button
+          class="navbar-toggler custom-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Collapse Menu -->
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarSupportedContent"
+        >
+          <!-- Center: Nav Links -->
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+            <li class="nav-item">
+              <a class="nav-link text-white active" aria-current="page" href="#"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#services">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#contacts">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Right: Animated Button -->
+          <div class="btn-animated" onclick="location.href='#contacts'">
+            <a href="#contacts" class="">Let’s Talk</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <!-- navBarEnd -->
+
+    <!-- heroSection start -->
+    <section class="py-5 bg-dark text-white hero-section">
+      <div class="container">
+        <div
+          class="row flex-column-reverse flex-md-row align-items-center centerContentOfHeroSection text-center text-md-start"
+        >
+          <!-- Left Side: Text -->
+          <div
+            class="col-md-6 atherInfo d-flex flex-column align-items-center align-items-md-start justify-content-center"
+          >
+            <h1 class="display-4 fw-bold">Hi, I'm Ather</h1>
+            <p class="lead mb-4 px-2 px-md-0">
+              I’m Ather, a passionate graphic designer with a keen eye for
+              aesthetics and storytelling. I specialize in crafting visual
+              experiences that communicate, inspire, and leave a lasting
+              impression. From brand identities to digital illustrations, every
+              project I take on is a reflection of my commitment to creativity
+              and design excellence.
+            </p>
+            <div class="btn-animated" onclick="location.href='#contacts'">
+              <a href="#contacts" class="">View Work</a>
+            </div>
+          </div>
+
+          <!-- Right Side: Image -->
+          <div
+            class="col-md-6 text-center mb-4 mb-md-0 rightImageOfHeroSection"
+          >
+            <img
+              src="images/atherPic/pic.jpeg"
+              alt="Ather's Graphic Work"
+              class="img-fluid rounded-circle w-75"
+              style="width: 50%; max-width: 350px; height: auto"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- heroSection end -->
+
+    <!-- about start-->
+    <section id="about" class="py-5 aboutMe pt-5">
+      <div class="container">
+        <div class="row align-items-start">
+          <!-- Left Side: Image -->
+          <div
+            class="col-md-5 text-center mb-4 mb-md-0 px-md-4 aboutLeftSideImg"
+          >
+            <img
+              src="images/about/1.jpg"
+              alt="Ather Profile"
+              class="img-fluid rounded shadow aboutImg"
+            />
+          </div>
+
+          <!-- Right Side: Text -->
+          <div class="col-md-7 aboutRightSide">
+            <h1 class="mb-3 fw-bolder">About Me</h1>
+            <p class="lead">
+              I’m Ather, a passionate graphic designer with over 3 years of
+              experience in the creative industry. I’ve worked extensively on
+              Fiverr, where I’ve helped clients from around the world bring
+              their ideas to life through clean, modern, and impactful visual
+              designs. From logo creation to brand identity and social media
+              graphics, I’ve handled a wide range of projects with a strong
+              focus on quality and client satisfaction.
+              <br />
+              <br />
+              My design philosophy is centered around storytelling — I believe
+              every color, font, and layout should serve a purpose. I love
+              turning abstract ideas into visually engaging content that speaks
+              directly to the audience. Whether you're building a new brand or
+              refreshing your existing look, I aim to provide thoughtful,
+              tailored design solutions that make you stand out in a crowded
+              digital world.
+            </p>
+
+            <!-- Social Icons -->
+            <div class="mt-4 d-flex aboutSocialIcons">
+              <a
+                href="https://www.instagram.com/skhenry939/"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/sheikh-yahya-714a6433a/"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="#"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- about end-->
+
+    <!-- project start-->
+    <section id="projects" class="py-5 bg-dark text-white pt-5 project">
+      <div class="container">
+        <h1 class="text-center mb-2 fw-bolder">My Projects</h1>
+        <p
+          class="text-center d-flex justify-content-center align-items-center mb-5"
+        >
+          Each project featured below reflects my passion for clean design,
+          user- <br />focused interfaces, and modern development practices. From
+          brand <br />identity visuals to full-scale digital assets, every
+          design is crafted with <br />
+          purpose and precision to help clients bring their ideas to life.
+        </p>
+
+        <!-- Carousel Start -->
+        <div
+          id="projectCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+              <div
+                class="d-flex justify-content-center gap-4 flex-column flex-md-row align-items-center"
+              >
+                <!-- Card 1 -->
+                <div class="card mb-4 mb-md-0" style="width: 18rem">
+                  <img
+                    src="images/project/1.png"
+                    class="card-img-top project-img"
+                    alt="Project 1"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Porsche 911 GT3 RS Design</h5>
+                    <p class="fs-6">
+                      A bold fusion of speed and style—designed to dominate both
+                      road and racetrack.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="card d-none d-md-block" style="width: 18rem">
+                  <img
+                    src="images/project/2.png"
+                    class="card-img-top project-img"
+                    alt="Project 2"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">EDM Poster Design</h5>
+                    <p class="fs-6">
+                      A vibrant EDM poster with neon colors and bold design,
+                      perfect for high-energy music.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+              <div
+                class="d-flex justify-content-center gap-4 flex-column flex-md-row align-items-center"
+              >
+                <!-- Card 3 -->
+                <div class="card mb-4 mb-md-0" style="width: 18rem">
+                  <img
+                    src="images/project/3.jpg"
+                    class="card-img-top project-img"
+                    alt="Project 3"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Try Again Poster Design</h5>
+                    <p class="fs-6">
+                      A creative blend of motion and message, inspiring strength
+                      and second chances.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card d-none d-md-block" style="width: 18rem">
+                  <img
+                    src="images/project/4.png"
+                    class="card-img-top project-img"
+                    alt="Project 4"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Style in Motion banner Design</h5>
+                    <p class="fs-6 paragraph">
+                      Bold, urban collage poster mixing fashion, nature, and
+                      street style.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+              <div
+                class="d-flex justify-content-center gap-4 flex-column flex-md-row align-items-center"
+              >
+                <!-- Card 3 -->
+                <div class="card mb-4 mb-md-0" style="width: 18rem">
+                  <img
+                    src="images/project/5.png"
+                    class="card-img-top project-img"
+                    alt="Project 3"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Sneakers Card</h5>
+                    <p class="fs-6">
+                      Bold, lightweight sneakers built for comfort, everyday
+                      style, and confident movement.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card d-none d-md-block" style="width: 18rem">
+                  <img
+                    src="images/project/6.png"
+                    class="card-img-top project-img"
+                    alt="Project 4"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Urban Hive Sneaker Design</h5>
+                    <p class="fs-6 paragraph">
+                      Step into confidence—where fashion meets function in every
+                      stride.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+              <div
+                class="d-flex justify-content-center gap-4 flex-column flex-md-row align-items-center"
+              >
+                <!-- Card 3 -->
+                <div class="card mb-4 mb-md-0" style="width: 18rem">
+                  <img
+                    src="images/project/7.png"
+                    class="card-img-top project-img"
+                    alt="Project 3"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Hotdog Poster Design</h5>
+                    <p class="fs-6">
+                      Hot, juicy, bold design that makes every bite look
+                      irresistible. Hotdog poster design with realistic vibe.
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card d-none d-md-block" style="width: 18rem">
+                  <img
+                    src="images/project/8.png"
+                    class="card-img-top project-img"
+                    alt="Project 4"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Bold Flavors Poster Design</h5>
+                    <p class="fs-6 paragraph">
+                      Bold visuals, fresh vibes, and juicy hotdogs that capture
+                      attention and spark instant hunger and cravings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+              <div
+                class="d-flex justify-content-center gap-4 flex-column flex-md-row align-items-center"
+              >
+                <!-- Card 3 -->
+                <div class="card mb-4 mb-md-0" style="width: 18rem">
+                  <img
+                    src="images/project/9.jpg"
+                    class="card-img-top project-img"
+                    alt="Project 3"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">Headphones Banner Design</h5>
+                    <p class="fs-6">
+                      Experience rich sound, deep bass, and premium comfort —
+                      now at a price you can’t ignore!
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="card d-none d-md-block" style="width: 18rem">
+                  <img
+                    src="images/project/10.png"
+                    class="card-img-top project-img"
+                    alt="Project 4"
+                  />
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Wireless Headphones Banner Design
+                    </h5>
+                    <p class="fs-6 paragraph">
+                      Beats Studio 3 Wireless Banner design with vibrant
+                      colours.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <button
+            class="carousel-control-prev prevIcon"
+            type="button"
+            data-bs-target="#projectCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next nextIcon"
+            type="button"
+            data-bs-target="#projectCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- Bootstrap Modal -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content bg-dark">
+          <div class="modal-body p-0">
+            <img src="" class="w-100" id="modalImage" alt="Project Image" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- project end-->
+
+    <!-- service start-->
+    <section class="services py-5 pt-5" id="services">
+      <div class="container">
+        <h1 class="text-center mb-5 fw-bolder">My Services</h1>
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-vector-pen text-pink mb-3"></i>
+                <h5 class="card-title">Logo Design</h5>
+                <p class="card-text">
+                  Custom logo designs that reflect your brand identity and leave
+                  a lasting impression.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-instagram text-pink mb-3"></i>
+                <h5 class="card-title">Social Media Design</h5>
+                <p class="card-text">
+                  Attractive post and story designs for platforms like Instagram
+                  and Facebook.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-palette-fill text-pink mb-3"></i>
+                <h5 class="card-title">Brand Identity</h5>
+                <p class="card-text">
+                  Brand kits including logo, typography and color palettes for
+                  consistent branding.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-file-earmark-image-fill text-pink mb-3"></i>
+                <h5 class="card-title">Poster & Flyer Design</h5>
+                <p class="card-text">
+                  Creative visuals that capture attention for events, promotions
+                  or announcements.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-box-seam text-pink mb-3"></i>
+                <h5 class="card-title">Packaging Design</h5>
+                <p class="card-text">
+                  Product packaging designs that stand out and communicate brand
+                  value.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm text-center p-3">
+              <div class="card-body">
+                <i class="bi bi-person-vcard-fill text-pink mb-3"></i>
+                <h5 class="card-title">Business Cards</h5>
+                <p class="card-text">
+                  Clean and professional business card layouts that make a great
+                  first impression.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- service end-->
+
+    <!-- contact start-->
+    <section id="contacts" class="py-5 contact bg-dark pt-5">
+      <div class="container">
+        <h1 class="text-center mb-2 fw-bolder">Contact Me</h1>
+        <p class="text-center introParagraph">
+          Feel free to reach out for any project, collaboration, or just to say
+          hi!
+        </p>
+
+        <div class="row align-items-start">
+          <!-- Left Side: Description -->
+          <div class="col-md-6 mb-4 mb-md-0 leftSide">
+            <h3 class="mb-3">
+              Let’s work together<span style="color: #fabb00; margin-left: 1px"
+                >.</span
+              >
+            </h3>
+            <p class="mb-3">
+              Whether you're looking to bring your brand to life with unique
+              visuals or need a dedicated designer for your next big project —
+              I'm here to help. With years of experience in graphic design and a
+              passion for creative storytelling, I work closely with clients to
+              deliver meaningful and impactful designs that truly stand out.
+              <br /><br />
+              Don't hesitate to reach out for collaborations, freelance
+              inquiries, or just a friendly hello!
+            </p>
+
+            <!-- Social Icons -->
+            <div class="mt-4 d-flex contactSocialIcon">
+              <a
+                href="https://www.instagram.com/skhenry939/"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/sheikh-yahya-714a6433a/"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="#"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Right Side: Contact Form -->
+          <div class="col-md-6">
+            <form>
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="Your email"
+                  required
+                />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Your Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="4"
+                  placeholder="Type your message..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-animated">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact end-->
+
+    <!-- footer start -->
+    <footer class="footer py-5 text-light">
+      <div class="container">
+        <div class="row">
+          <!-- 1. Left: About -->
+          <div class="col-md-3 mb-4 footerAbout">
+            <a class="navbar-brand text-white fw-bold footerLogo" href="#"
+              >Ather<span style="color: #fabb00; margin-left: 1px">.</span>
+            </a>
+            <p>
+              I'm Ather, a passionate designer and developer offering creative
+              services in UI/UX design and branding.
+            </p>
+          </div>
+
+          <!-- 2. Quick Links -->
+          <div class="col-md-3 mb-4 quickLinks">
+            <h5 class="fw-bold">Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#about" class="footer-link">About Me</a></li>
+              <li><a href="#projects" class="footer-link">Projects</a></li>
+              <li><a href="#service" class="footer-link">Services</a></li>
+              <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- 3. Get in Touch -->
+          <div class="col-md-3 mb-4 getInTouch">
+            <h5 class="fw-bold">Get in Touch</h5>
+            <p>
+              Email:
+              <a href="mailto:ather@example.com" class="getInTouchLink"
+                >ather@example.com</a
+              >
+            </p>
+            <p>
+              Phone:
+              <a href="tel:+1234567890" class="getInTouchLink">+123 456 7890</a>
+            </p>
+            <p>City: Karachi, Pakistan</p>
+          </div>
+
+          <!-- 4. Social Icons -->
+          <div class="col-md-3 mb-4 socialIconsPart">
+            <h5 class="fw-bold">Follow Me</h5>
+            <p class="mt-3">
+              Stay connected with me on social media for design tips, updates,
+              and a little dose of inspiration!
+            </p>
+            <div class="mt-4 d-flex">
+              <a
+                href="https://www.instagram.com/skhenry939/"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/sheikh-yahya-714a6433a/"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+              <a
+                href="#"
+                target="_blank"
+                class="me-3 socialIcon"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <p class="text-center mt-3 mb-0 copyRightParagraph">
+          &copy; 2025 Ather. All rights reserved.
+        </p>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- script start -->
+    <!-- project img popUp script -->
+    <script>
+      const images = document.querySelectorAll(".project-img");
+      const modalImage = document.getElementById("modalImage");
+
+      images.forEach((img) => {
+        img.addEventListener("click", () => {
+          const src = img.getAttribute("src");
+          modalImage.setAttribute("src", src);
+          const modal = new bootstrap.Modal(
+            document.getElementById("imageModal")
+          );
+          modal.show();
+        });
+      });
+    </script>
+
+    <!-- navLink active script -->
+    <script>
+      const sections = document.querySelectorAll("section");
+      const navLinks = document.querySelectorAll(".nav-link");
+
+      // Add click event to highlight clicked link
+      navLinks.forEach((link) => {
+        link.addEventListener("click", function () {
+          navLinks.forEach((l) => l.classList.remove("active"));
+          this.classList.add("active");
+        });
+      });
+
+      // Update active link on scroll
+      window.addEventListener("scroll", () => {
+        let current = "";
+
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop - 100;
+          if (pageYOffset >= sectionTop) {
+            current = section.getAttribute("id");
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove("active");
+          if (link.getAttribute("href") === `#${current}`) {
+            link.classList.add("active");
+          }
+        });
+      });
+    </script>
+    <script>
+      window.addEventListener("load", () => {
+        const loader = document.getElementById("loader");
+        setTimeout(() => {
+          loader.classList.add("fade-out");
+        }, 2000);
+      });
+    </script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <!-- script end -->
+  </body>
+</html>
